@@ -1,0 +1,16 @@
+.playarea-div{
+
+}
+
+.playarea-div  input{
+    background-color: white;
+    width: 3rem;
+    height: 3rem;
+    margin-right: 1rem ;
+    border-radius:  0.4rem;
+    color: black;
+    font-weight: 1000;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2rem;
+}

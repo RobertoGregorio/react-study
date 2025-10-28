@@ -1,0 +1,14 @@
+.catalogitem{
+    display: flex;
+    border: solid 1px black;
+}
+
+.catalogitem li{
+    display: flex;
+}
+
+
+.catalogitem img {
+    width: 120px;
+    height: 120px;
+}
